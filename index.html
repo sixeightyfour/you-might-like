@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>You Might Like Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>You Might Like...</h1>
+
+    <p>
+      Enter a mainlist URL to get similar articles.
+    </p>
+
+    <form id="searchForm">
+      <label for="urlInput">URL</label>
+      <div class="input-row">
+        <input
+          id="urlInput"
+          type="url"
+          placeholder="http://scp-wiki.wikidot.com/scp-002"
+          required
+        />
+        <button type="submit">Find Similar</button>
+      </div>
+    </form>
+
+    <section id="status" class="status"></section>
+
+    <section id="sourceArticle" class="source-article hidden"></section>
+
+    <section>
+      <h2>Most Similar Pages</h2>
+      <div id="results" class="results"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
