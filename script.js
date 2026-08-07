@@ -1,7 +1,6 @@
 // URL for Tag Data
 const DATA_URL =
-  "https://raw.githubusercontent.com/sixeightyfour/DataMaBobber/refs/heads/main/docs/data/scp_articles.json";
-
+  "https://raw.githubusercontent.com/sixeightyfour/DataMaBobber/refs/heads/main/docs/data/scp_articles_detailed.json";
 const form = document.getElementById("searchForm");
 const urlInput = document.getElementById("urlInput");
 const statusEl = document.getElementById("status");
