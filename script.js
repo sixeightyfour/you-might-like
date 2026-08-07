@@ -128,7 +128,7 @@ function findSimilarArticles(sourceArticle, articleList, limit = 20) {
     .slice(0, limit);
 }
 
-// Removes Hidden / Crom Tags from Comparison
+// Remove Hidden / Crom Tags from Comparison
 function cleanTags(tags) {
   if (!Array.isArray(tags)) {
     return new Set();
